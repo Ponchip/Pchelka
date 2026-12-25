@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Pchelka KBR — Клининг и химчистка в Тырныаузе</title>
-  <meta name="description" content="Профессиональная уборка помещений и домов, химчистка мебели и ковров, аренда оборудования и продажа профсредств в Тырныаузе. Индивидуальный расчёт в WhatsApp.">
+  <title>Pchelka KBR — Клининг, химчистка и озонирование в Тырныаузе</title>
+  <meta name="description" content="Профессиональная уборка помещений и домов, химчистка мебели и ковров, химчистка автосалона, озонирование, аренда оборудования и продажа профсредств в Тырныаузе. Индивидуальный расчёт в WhatsApp.">
   <meta name="theme-color" content="#FFFBEB">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:title" content="Pchelka KBR — Клининг и химчистка в Тырныаузе">
-  <meta property="og:description" content="Уборка помещений и домов, химчистка мебели и ковров, аренда техники и профсредства. Расчёт стоимости по фото или площади в WhatsApp.">
+  <meta property="og:description" content="Уборка помещений и домов, химчистка мебели, ковров и автосалона, озонирование, аренда техники и профсредства. Расчёт стоимости по фото или площади в WhatsApp.">
   <meta property="og:image" content="assets/logo.jpg">
 
   <!-- Favicon -->
@@ -728,7 +728,7 @@
       }
 
       .grid-photos {
-        grid-template-columns: repeat(4, 1fr);
+        grid-template-columns: repeat(3, 1fr);
         gap: 16px;
       }
 
@@ -802,9 +802,9 @@
             <span class="badge" id="heroBadge">Клининг · Тырныауз</span>
           </div>
           <p class="tagline" id="heroTagline">Клининг Пчелка · Выезд по городу</p>
-          <h1 id="heroTitle">Pchelka KBR — чистый дом и офис без лишних хлопот</h1>
+          <h1 id="heroTitle">Pchelka KBR — чистый дом, офис и авто без лишних хлопот</h1>
           <p class="hero-desc" id="heroDesc">
-            Уборка помещений и домов, химчистка мебели и ковров, аренда профессионального оборудования и продажа профсредств в Тырныаузе.
+            Уборка помещений и домов, химчистка мебели и ковров, химчистка автосалона, озонирование, аренда профессионального оборудования и продажа профсредств в Тырныаузе.
           </p>
           <div class="hero-actions">
             <a id="heroWaBtn" class="btn btn-wa" href="#" target="_blank" rel="noopener" data-track="wa_click">
@@ -840,7 +840,7 @@
     <section id="photos">
       <div class="container">
         <h2>Фото работ</h2>
-        <p class="section-lead">Аккуратный процесс уборки, до/после и результат на реальных объектах.</p>
+        <p class="section-lead">Реальный процесс уборки, химчистки, оборудование и вход в офис в Тырныаузе.</p>
         <div class="grid-photos" id="photosGrid"></div>
       </div>
     </section>
@@ -924,7 +924,6 @@
       name: "Pchelka KBR",
       tagline: "Клининг Пчелка · Выезд по городу",
       city: "Тырныауз",
-      // При необходимости легко заменить адрес здесь:
       address: "Эльбрусский проспект, 53, Тырныауз",
       phone: "79280792118",
       phoneDisplay: "+7 (928) 079-21-18",
@@ -932,33 +931,43 @@
       mapUrl: "https://yandex.ru/maps/?text=" + encodeURIComponent("Тырныауз, Эльбрусский проспект, 53"),
       instagramUrl: "https://www.instagram.com/pchelka_kbr_07/",
       logoUrl: "assets/logo.jpg",
+
+      // Фото для главного экрана ПК (вход в офис)
+      heroPhoto: {
+        src: "assets/Вход.jpg",
+        caption: "Вход в офис — Эльбрусский проспект, 53"
+      },
+
+      // Галерея работ (без фото торта!)
       photos: [
-        { src: "assets/11.jpg", caption: "Уборка помещений и домов" },
-        { src: "assets/1.png", caption: "Химчистка мебели и ковров" },
+        { src: "assets/11.jpg", caption: "Химчистка мягкой мебели и уборка помещений" },
+        { src: "assets/1.png", caption: "Чистка дивана" },
         { src: "assets/3.jpg", caption: "Профессиональное оборудование" },
         { src: "assets/4.jpg", caption: "Чистота до и после" },
-        { src: "assets/1.jpg", caption: "Торт и 5 лет" },
+        { src: "assets/Вход.jpg", caption: "Вход в офис (Эльбрусский, 53)" },
+        { src: "assets/Вход2.jpg", caption: "Вход со стороны улицы" }
       ],
+
       services: [
         {
           name: "Уборка помещений и домов",
-          description: "Поддерживающая, генеральная и комплексная уборка квартир, домов и офисов.",
+          description: "Поддерживающая, генеральная уборка квартир, домов и коммерческих помещений.",
           priceLabel: "Индивидуальный расчёт"
         },
         {
           name: "Химчистка мебели и ковров",
-          description: "Бережная чистка диванов, кресел, ковров и матрасов с профессиональной техникой.",
+          description: "Бережная чистка диванов, кресел, ковров и матрасов профессиональной техникой.",
           priceLabel: "Индивидуальный расчёт"
         },
         {
-          name: "Аренда оборудования",
-          description: "Профессиональная техника для уборки и химчистки — удобно для самостоятельной чистки.",
-          priceLabel: "По запросу"
+          name: "Химчистка автосалона",
+          description: "Глубокая чистка салона автомобиля: сиденья, ковролин, пластик, потолок.",
+          priceLabel: "Индивидуальный расчёт"
         },
         {
-          name: "Продажа профсредств",
-          description: "Профессиональная химия для чистоты, которая эффективно справляется со сложными загрязнениями.",
-          priceLabel: "По запросу"
+          name: "Озонирование помещений и авто",
+          description: "Удаление неприятных запахов, бактерий и дезинфекция озоном в помещении или авто.",
+          priceLabel: "Индивидуальный расчёт"
         },
         {
           name: "Уборка после ремонта",
@@ -969,8 +978,19 @@
           name: "Мытьё окон и выезд",
           description: "Мойка стёкол, рам и подоконников. Выезд по Тырныаузу и району по согласованию.",
           priceLabel: "По запросу"
+        },
+        {
+          name: "Аренда оборудования",
+          description: "Профессиональная техника для уборки и химчистки — удобно для самостоятельной чистки.",
+          priceLabel: "По запросу"
+        },
+        {
+          name: "Продажа профсредств и инвентаря",
+          description: "Профессиональная химия и инвентарь для уборки, эффективно справляется со сложными загрязнениями.",
+          priceLabel: "По запросу"
         }
       ],
+
       features: [
         {
           icon: "🧴",
@@ -993,6 +1013,7 @@
           text: "Работаем по чек-листу, бережно относимся к вещам и поверхностям."
         }
       ],
+
       reviews: [
         {
           author: "Клиент",
@@ -1010,11 +1031,12 @@
           text: "Удобный выезд по городу и приятное общение. Рекомендуем Pchelka KBR, будем обращаться ещё."
         }
       ],
+
       final: {
         title: "Нужна уборка?",
         text: "Напишите в WhatsApp — рассчитаем стоимость по площади или фото."
       },
-      // Вставьте ID счётчика Яндекс.Метрики (число) или оставьте null, чтобы не подключать
+
       metrikaId: null
     };
 
@@ -1050,7 +1072,7 @@
       box.className = "media-box";
 
       const img = document.createElement("img");
-      img.src = src;
+      img.src = encodeURI(src);
       img.alt = caption;
       img.loading = "lazy";
 
@@ -1072,15 +1094,12 @@
       const generalWa = waLink(`Здравствуйте! Хочу рассчитать стоимость уборки в ${CONFIG.name}`);
       const telHref = `tel:+${CONFIG.phone}`;
 
-      // Inject inline SVG WhatsApp icons
       document.querySelectorAll("[data-wa-icon]").forEach(el => {
         el.innerHTML = WA_ICON_SVG;
       });
 
-      // Logos
       document.querySelectorAll("[data-logo-slot]").forEach(renderLogoSlot);
 
-      // Header & Hero text
       document.getElementById("headerBrandName").textContent = CONFIG.name;
       document.getElementById("headerPhone").textContent = CONFIG.phoneDisplay;
       document.getElementById("headerPhone").href = telHref;
@@ -1092,9 +1111,10 @@
       document.getElementById("heroPhoneBtn").href = telHref;
       document.getElementById("heroMapBtn").href = CONFIG.mapUrl;
 
-      // Hero media & facts
-      const heroPhoto = CONFIG.photos[5] || { src: "assets/1.jpg", caption: CONFIG.name };
+      // Hero media (фото входа, а не торт)
+      const heroPhoto = CONFIG.heroPhoto || CONFIG.photos[0];
       document.getElementById("heroMedia").appendChild(createMediaNode(heroPhoto.src, heroPhoto.caption));
+
       document.getElementById("heroFacts").innerHTML = `
         <div class="fact-item"><strong>Адрес</strong><span>${esc(CONFIG.address)}</span></div>
         <div class="fact-item"><strong>Режим работы</strong><span>${esc(CONFIG.hours)}</span></div>
@@ -1102,7 +1122,6 @@
         <div class="fact-item"><strong>Выезд</strong><span>По городу и району</span></div>
       `;
 
-      // Services
       document.getElementById("servicesGrid").innerHTML = CONFIG.services.map(s => {
         const msg = `Здравствуйте! Хочу узнать стоимость: «${s.name}» в ${CONFIG.name}`;
         return `
@@ -1120,7 +1139,6 @@
         `;
       }).join("");
 
-      // Photos
       const photosGrid = document.getElementById("photosGrid");
       CONFIG.photos.forEach(p => {
         const fig = document.createElement("figure");
@@ -1132,7 +1150,6 @@
         photosGrid.appendChild(fig);
       });
 
-      // Features
       document.getElementById("featuresGrid").innerHTML = CONFIG.features.map(f => `
         <article class="feature-card">
           <div class="feature-icon" aria-hidden="true">${esc(f.icon)}</div>
@@ -1143,7 +1160,6 @@
         </article>
       `).join("");
 
-      // Reviews
       document.getElementById("reviewsGrid").innerHTML = CONFIG.reviews.map(r => `
         <article class="card review-card">
           <div class="review-meta">
@@ -1154,7 +1170,6 @@
         </article>
       `).join("");
 
-      // Contacts
       document.getElementById("contactsList").innerHTML = `
         <div class="contact-item">
           <span class="contact-icon" aria-hidden="true">📍</span>
@@ -1188,22 +1203,18 @@
       document.getElementById("contactsMapBtn").href = CONFIG.mapUrl;
       document.getElementById("contactsIgBtn").href = CONFIG.instagramUrl;
 
-      // Final CTA
       document.getElementById("finalTitle").textContent = CONFIG.final.title;
       document.getElementById("finalText").textContent = CONFIG.final.text;
       document.getElementById("finalWaBtn").href = generalWa;
       document.getElementById("finalPhoneBtn").href = telHref;
       document.getElementById("finalPhoneBtn").textContent = CONFIG.phoneDisplay;
 
-      // Sticky bar
       document.getElementById("stickyWaBtn").href = generalWa;
       document.getElementById("stickyPhoneBtn").href = telHref;
 
-      // Footer
       document.getElementById("footerYear").textContent = new Date().getFullYear();
       document.getElementById("footerName").textContent = CONFIG.name;
 
-      // Yandex.Metrika (optional)
       if (CONFIG.metrikaId) {
         (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
         m[i].l=1*new Date();
