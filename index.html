@@ -933,10 +933,11 @@
       instagramUrl: "https://www.instagram.com/pchelka_kbr_07/",
       logoUrl: "assets/logo.jpg",
       photos: [
-        { src: "assets/1.jpg", caption: "Уборка помещений и домов" },
+        { src: "assets/11.jpg", caption: "Уборка помещений и домов" },
         { src: "assets/1.png", caption: "Химчистка мебели и ковров" },
         { src: "assets/3.jpg", caption: "Профессиональное оборудование" },
-        { src: "assets/4.jpg", caption: "Чистота до и после" }
+        { src: "assets/4.jpg", caption: "Чистота до и после" },
+        { src: "assets/1.jpg", caption: "Торт и 5 лет" },
       ],
       services: [
         {
@@ -1092,7 +1093,7 @@
       document.getElementById("heroMapBtn").href = CONFIG.mapUrl;
 
       // Hero media & facts
-      const heroPhoto = CONFIG.photos[0] || { src: "assets/1.jpg", caption: CONFIG.name };
+      const heroPhoto = CONFIG.photos[5] || { src: "assets/1.jpg", caption: CONFIG.name };
       document.getElementById("heroMedia").appendChild(createMediaNode(heroPhoto.src, heroPhoto.caption));
       document.getElementById("heroFacts").innerHTML = `
         <div class="fact-item"><strong>Адрес</strong><span>${esc(CONFIG.address)}</span></div>
