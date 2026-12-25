@@ -1,0 +1,1225 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pchelka KBR — Клининг и химчистка в Тырныаузе</title>
+  <meta name="description" content="Профессиональная уборка помещений и домов, химчистка мебели и ковров, аренда оборудования и продажа профсредств в Тырныаузе. Индивидуальный расчёт в WhatsApp.">
+  <meta name="theme-color" content="#FFFBEB">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Pchelka KBR — Клининг и химчистка в Тырныаузе">
+  <meta property="og:description" content="Уборка помещений и домов, химчистка мебели и ковров, аренда техники и профсредства. Расчёт стоимости по фото или площади в WhatsApp.">
+  <meta property="og:image" content="assets/logo.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23FEF3C7' stroke='%23D97706' stroke-width='4'/%3E%3Ctext y='.9em' x='50%25' text-anchor='middle' font-size='64'%3E%F0%9F%90%9D%3C/text%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="assets/logo.jpg">
+
+  <style>
+    :root {
+      --bg: #FFFBEB;
+      --card: #FFFFFF;
+      --card-2: #FEF3C7;
+      --border: #E7E5E4;
+      --text: #1C1917;
+      --muted: #57534E;
+      --accent: #D97706;
+      --accent-soft: rgba(245, 158, 11, 0.16);
+      --wa: #25D366;
+      --wa-hover: #1EBE5D;
+      --wa-text: #081C10;
+      --radius-lg: 16px;
+      --radius-md: 12px;
+      --shadow-sm: 0 2px 10px rgba(28, 25, 23, 0.04);
+      --shadow-md: 0 10px 30px rgba(28, 25, 23, 0.07);
+      --container: 520px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding-bottom: calc(88px + env(safe-area-inset-bottom, 0px));
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, a {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    /* Desktop Header (hidden on mobile) */
+    .site-header {
+      display: none;
+    }
+
+    /* Logo */
+    .logo-wrap {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 2px solid var(--accent);
+      background: var(--card-2);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .logo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .logo-fallback {
+      width: 100%;
+      height: 100%;
+      display: grid;
+      place-items: center;
+      font-size: 30px;
+      background: linear-gradient(135deg, #FEF3C7, #FDE68A);
+      line-height: 1;
+    }
+
+    /* Badges & Typography */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: #92400E;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+    }
+
+    .tagline {
+      margin: 12px 0 4px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: 30px;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    h2 {
+      margin: 0 0 8px;
+      font-size: 24px;
+      line-height: 1.2;
+      letter-spacing: -0.015em;
+    }
+
+    h3 {
+      margin: 0;
+      font-size: 17px;
+      line-height: 1.3;
+    }
+
+    .section-lead {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 12px 18px;
+      border-radius: var(--radius-md);
+      font-size: 15px;
+      font-weight: 650;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.12s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+      text-align: center;
+    }
+
+    .btn:active {
+      transform: scale(0.985);
+    }
+
+    .btn svg {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+    }
+
+    .btn-wa {
+      background: var(--wa);
+      color: var(--wa-text);
+      box-shadow: 0 4px 14px rgba(37, 211, 102, 0.28);
+    }
+
+    .btn-wa:hover {
+      background: var(--wa-hover);
+    }
+
+    .btn-secondary {
+      background: var(--card);
+      color: var(--text);
+      border-color: var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-secondary:hover {
+      background: var(--card-2);
+      border-color: #FCD34D;
+    }
+
+    .btn-accent {
+      background: var(--accent-soft);
+      color: #92400E;
+      border-color: rgba(217, 119, 6, 0.25);
+    }
+
+    .btn-accent:hover {
+      background: #FDE68A;
+    }
+
+    .btn-sm {
+      min-height: 42px;
+      padding: 9px 14px;
+      font-size: 14px;
+    }
+
+    /* Sections */
+    section {
+      padding: 28px 0;
+    }
+
+    /* Hero */
+    .hero {
+      padding-top: 22px;
+      padding-bottom: 24px;
+    }
+
+    .hero-top-mobile {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .hero-desc {
+      margin: 0 0 20px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .hero-card {
+      display: none;
+    }
+
+    /* Photo & Fallback */
+    .media-box {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: var(--card-2);
+      border: 1px solid var(--border);
+    }
+
+    .media-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .media-placeholder {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 16px;
+      text-align: center;
+      background: linear-gradient(145deg, #FEF3C7 0%, #FFFBEB 100%);
+      color: #92400E;
+    }
+
+    .media-placeholder .ph-icon {
+      font-size: 32px;
+      line-height: 1;
+    }
+
+    .media-placeholder .ph-text {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .media-placeholder .ph-sub {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* Cards & Grids */
+    .grid-services,
+    .grid-features,
+    .grid-reviews {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .grid-photos {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* Service Card */
+    .service-card {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .service-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .price-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--card-2);
+      border: 1px solid #FDE68A;
+      color: #92400E;
+      font-size: 12px;
+      font-weight: 650;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .service-desc {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+      flex: 1;
+    }
+
+    .service-card .btn {
+      width: 100%;
+      margin-top: 4px;
+    }
+
+    /* Photo Card */
+    .photo-card {
+      margin: 0;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 8px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .photo-card figcaption {
+      margin-top: 8px;
+      padding: 0 4px 2px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text);
+      line-height: 1.3;
+    }
+
+    /* Feature Card */
+    .feature-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .feature-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--card-2);
+      display: grid;
+      place-items: center;
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+
+    .feature-card p {
+      margin: 4px 0 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    /* Review Card */
+    .review-card {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .review-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .review-author {
+      font-weight: 650;
+      font-size: 14px;
+    }
+
+    .review-source {
+      font-size: 12px;
+      color: var(--muted);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    .review-text {
+      margin: 0;
+      font-size: 14px;
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    /* Contacts */
+    .contacts-card {
+      display: grid;
+      gap: 16px;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 12px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 15px;
+    }
+
+    .contact-icon {
+      font-size: 18px;
+      line-height: 1.4;
+      flex-shrink: 0;
+    }
+
+    .contact-label {
+      display: block;
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .contact-value {
+      font-weight: 500;
+    }
+
+    .contact-value a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    .contacts-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .contacts-actions .btn {
+      flex: 1 1 180px;
+    }
+
+    /* Final CTA */
+    .cta-box {
+      background: linear-gradient(135deg, #FEF3C7 0%, #FFFBEB 100%);
+      border: 1px solid #FDE68A;
+      border-radius: var(--radius-lg);
+      padding: 24px 18px;
+      text-align: center;
+      box-shadow: var(--shadow-md);
+    }
+
+    .cta-box p {
+      margin: 8px auto 18px;
+      max-width: 560px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .cta-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      justify-content: center;
+    }
+
+    /* Footer */
+    footer {
+      padding: 20px 0 12px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      margin-top: 12px;
+    }
+
+    /* Mobile Sticky Bottom Bar */
+    .sticky-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 50;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px));
+      background: rgba(255, 251, 235, 0.94);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid var(--border);
+      box-shadow: 0 -6px 20px rgba(28, 25, 23, 0.06);
+    }
+
+    .sticky-bar .btn-wa {
+      flex: 1;
+      min-height: 48px;
+    }
+
+    .sticky-call {
+      width: 48px;
+      height: 48px;
+      border-radius: var(--radius-md);
+      background: var(--card);
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      font-size: 20px;
+      flex-shrink: 0;
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* Desktop Layout */
+    @media (min-width: 900px) {
+      :root {
+        --container: 1120px;
+      }
+
+      body {
+        padding-bottom: 0;
+      }
+
+      .container {
+        padding: 0 24px;
+      }
+
+      .site-header {
+        display: block;
+        position: sticky;
+        top: 0;
+        z-index: 40;
+        background: rgba(255, 251, 235, 0.92);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--border);
+      }
+
+      .header-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        height: 76px;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font-weight: 750;
+        font-size: 18px;
+        white-space: nowrap;
+      }
+
+      .brand .logo-wrap {
+        width: 46px;
+        height: 46px;
+      }
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 22px;
+        font-size: 14px;
+        font-weight: 600;
+        color: var(--muted);
+      }
+
+      .nav-links a:hover {
+        color: var(--accent);
+      }
+
+      .header-right {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+
+      .header-phone {
+        font-size: 14px;
+        font-weight: 700;
+        white-space: nowrap;
+      }
+
+      .header-phone:hover {
+        color: var(--accent);
+      }
+
+      section {
+        padding: 40px 0;
+      }
+
+      .hero {
+        padding: 44px 0 36px;
+      }
+
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1.08fr 0.92fr;
+        gap: 36px;
+        align-items: center;
+      }
+
+      .hero-top-mobile .logo-wrap {
+        display: none;
+      }
+
+      h1 {
+        font-size: 42px;
+      }
+
+      h2 {
+        font-size: 30px;
+      }
+
+      .hero-actions {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+
+      .hero-card {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-lg);
+        padding: 16px;
+        box-shadow: var(--shadow-md);
+      }
+
+      .hero-facts {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+      }
+
+      .fact-item {
+        background: var(--bg);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 10px 12px;
+        font-size: 13px;
+      }
+
+      .fact-item strong {
+        display: block;
+        color: var(--text);
+        font-size: 12px;
+        margin-bottom: 2px;
+      }
+
+      .fact-item span {
+        color: var(--muted);
+      }
+
+      .grid-services {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+      }
+
+      .grid-photos {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px;
+      }
+
+      .grid-features {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px;
+      }
+
+      .feature-card {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .grid-reviews {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+      }
+
+      .contacts-card {
+        grid-template-columns: 1.2fr 0.8fr;
+        align-items: center;
+        padding: 24px;
+      }
+
+      .cta-box {
+        padding: 40px 32px;
+      }
+
+      .cta-actions {
+        flex-direction: row;
+      }
+
+      .sticky-bar {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Desktop Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="logo-wrap" data-logo-slot></span>
+        <span id="headerBrandName">Pchelka KBR</span>
+      </a>
+      <nav class="nav-links" aria-label="Основная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#photos">Фото</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="header-right">
+        <a id="headerPhone" class="header-phone" href="tel:+79280792118" data-track="phone_click">+7 (928) 079-21-18</a>
+        <a id="headerWaBtn" class="btn btn-wa btn-sm" href="#" target="_blank" rel="noopener" data-track="wa_click">
+          <span data-wa-icon></span>
+          <span>Рассчитать стоимость</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-top-mobile">
+            <div class="logo-wrap" data-logo-slot></div>
+            <span class="badge" id="heroBadge">Клининг · Тырныауз</span>
+          </div>
+          <p class="tagline" id="heroTagline">Клининг Пчелка · Выезд по городу</p>
+          <h1 id="heroTitle">Pchelka KBR — чистый дом и офис без лишних хлопот</h1>
+          <p class="hero-desc" id="heroDesc">
+            Уборка помещений и домов, химчистка мебели и ковров, аренда профессионального оборудования и продажа профсредств в Тырныаузе.
+          </p>
+          <div class="hero-actions">
+            <a id="heroWaBtn" class="btn btn-wa" href="#" target="_blank" rel="noopener" data-track="wa_click">
+              <span data-wa-icon></span>
+              <span>Рассчитать стоимость в WhatsApp</span>
+            </a>
+            <a id="heroPhoneBtn" class="btn btn-secondary" href="tel:+79280792118" data-track="phone_click">
+              Позвонить
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Краткая информация">
+          <div id="heroMedia"></div>
+          <div class="hero-facts" id="heroFacts"></div>
+          <a id="heroMapBtn" class="btn btn-accent btn-sm" href="#" target="_blank" rel="noopener">
+            Открыть на карте
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+      <div class="container">
+        <h2>Услуги и стоимость</h2>
+        <p class="section-lead">Все цены рассчитываются индивидуально — по площади, типу загрязнений или фото в WhatsApp.</p>
+        <div class="grid-services" id="servicesGrid"></div>
+      </div>
+    </section>
+
+    <!-- Photos -->
+    <section id="photos">
+      <div class="container">
+        <h2>Фото работ</h2>
+        <p class="section-lead">Аккуратный процесс уборки, до/после и результат на реальных объектах.</p>
+        <div class="grid-photos" id="photosGrid"></div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features">
+      <div class="container">
+        <h2>Почему выбирают нас</h2>
+        <p class="section-lead">Бережный подход к поверхностям, прозрачное согласование и удобный выезд.</p>
+        <div class="grid-features" id="featuresGrid"></div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section id="reviews">
+      <div class="container">
+        <h2>Отзывы клиентов</h2>
+        <p class="section-lead">Делимся обратной связью — больше примеров и сторис в нашем Instagram.</p>
+        <div class="grid-reviews" id="reviewsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Contacts -->
+    <section id="contacts">
+      <div class="container">
+        <h2>Где нас найти</h2>
+        <p class="section-lead">Работаем по Тырныаузу и району — согласуем удобное время выезда.</p>
+        <div class="card contacts-card">
+          <div class="contact-list" id="contactsList"></div>
+          <div class="contacts-actions">
+            <a id="contactsMapBtn" class="btn btn-secondary" href="#" target="_blank" rel="noopener">
+              Открыть на карте
+            </a>
+            <a id="contactsIgBtn" class="btn btn-accent" href="#" target="_blank" rel="noopener">
+              Instagram
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section>
+      <div class="container">
+        <div class="cta-box">
+          <h2 id="finalTitle">Нужна уборка?</h2>
+          <p id="finalText">Напишите в WhatsApp — рассчитаем стоимость по площади или фото.</p>
+          <div class="cta-actions">
+            <a id="finalWaBtn" class="btn btn-wa" href="#" target="_blank" rel="noopener" data-track="wa_click">
+              <span data-wa-icon></span>
+              <span>Рассчитать стоимость в WhatsApp</span>
+            </a>
+            <a id="finalPhoneBtn" class="btn btn-secondary" href="tel:+79280792118" data-track="phone_click">
+              +7 (928) 079-21-18
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © <span id="footerYear"></span> <span id="footerName">Pchelka KBR</span> · Тырныауз. Все права защищены.
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Bar -->
+  <div class="sticky-bar" role="region" aria-label="Быстрая связь">
+    <a id="stickyWaBtn" class="btn btn-wa" href="#" target="_blank" rel="noopener" data-track="wa_click">
+      <span data-wa-icon></span>
+      <span>Рассчитать стоимость</span>
+    </a>
+    <a id="stickyPhoneBtn" class="sticky-call" href="tel:+79280792118" aria-label="Позвонить" data-track="phone_click">
+      📞
+    </a>
+  </div>
+
+  <script>
+    const CONFIG = {
+      name: "Pchelka KBR",
+      tagline: "Клининг Пчелка · Выезд по городу",
+      city: "Тырныауз",
+      // При необходимости легко заменить адрес здесь:
+      address: "Эльбрусский проспект, 68, Тырныауз",
+      phone: "79280792118",
+      phoneDisplay: "+7 (928) 079-21-18",
+      hours: "Ежедневно 09:00–20:00 (по договорённости)",
+      mapUrl: "https://yandex.ru/maps/?text=" + encodeURIComponent("Тырныауз, Эльбрусский проспект, 68"),
+      instagramUrl: "https://www.instagram.com/pchelka_kbr_07/",
+      logoUrl: "assets/logo.jpg",
+      photos: [
+        { src: "assets/1.jpg", caption: "Уборка помещений и домов" },
+        { src: "assets/1.png", caption: "Химчистка мебели и ковров" },
+        { src: "assets/3.jpg", caption: "Профессиональное оборудование" },
+        { src: "assets/4.jpg", caption: "Чистота до и после" }
+      ],
+      services: [
+        {
+          name: "Уборка помещений и домов",
+          description: "Поддерживающая, генеральная и комплексная уборка квартир, домов и офисов.",
+          priceLabel: "Индивидуальный расчёт"
+        },
+        {
+          name: "Химчистка мебели и ковров",
+          description: "Бережная чистка диванов, кресел, ковров и матрасов с профессиональной техникой.",
+          priceLabel: "Индивидуальный расчёт"
+        },
+        {
+          name: "Аренда оборудования",
+          description: "Профессиональная техника для уборки и химчистки — удобно для самостоятельной чистки.",
+          priceLabel: "По запросу"
+        },
+        {
+          name: "Продажа профсредств",
+          description: "Профессиональная химия для чистоты, которая эффективно справляется со сложными загрязнениями.",
+          priceLabel: "По запросу"
+        },
+        {
+          name: "Уборка после ремонта",
+          description: "Удаление строительной пыли, следов материалов и финишная доводка комнат до чистоты.",
+          priceLabel: "Индивидуальный расчёт"
+        },
+        {
+          name: "Мытьё окон и выезд",
+          description: "Мойка стёкол, рам и подоконников. Выезд по Тырныаузу и району по согласованию.",
+          priceLabel: "По запросу"
+        }
+      ],
+      features: [
+        {
+          icon: "🧴",
+          title: "Профхимия и безопасность",
+          text: "Используем проверенные средства, безопасные для детей и питомцев."
+        },
+        {
+          icon: "⚙️",
+          title: "Своё оборудование",
+          text: "Работаем профессиональной техникой — также доступна аренда оборудования."
+        },
+        {
+          icon: "🚗",
+          title: "Выезд по городу",
+          text: "Удобное согласование времени выезда и расчёт стоимости прямо в WhatsApp."
+        },
+        {
+          icon: "✅",
+          title: "Аккуратные клинеры",
+          text: "Работаем по чек-листу, бережно относимся к вещам и поверхностям."
+        }
+      ],
+      reviews: [
+        {
+          author: "Клиент",
+          source: "Отзыв из Instagram",
+          text: "Быстро рассчитали стоимость в WhatsApp, приехали вовремя и навели идеальную чистоту. Очень аккуратная работа."
+        },
+        {
+          author: "Клиент",
+          source: "Отзыв из Instagram",
+          text: "Обращались за химчисткой и арендой оборудования — всё подробно объяснили, результат порадовал."
+        },
+        {
+          author: "Клиент",
+          source: "Отзыв из Instagram",
+          text: "Удобный выезд по городу и приятное общение. Рекомендуем Pchelka KBR, будем обращаться ещё."
+        }
+      ],
+      final: {
+        title: "Нужна уборка?",
+        text: "Напишите в WhatsApp — рассчитаем стоимость по площади или фото."
+      },
+      // Вставьте ID счётчика Яндекс.Метрики (число) или оставьте null, чтобы не подключать
+      metrikaId: null
+    };
+
+    const WA_ICON_SVG = `
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+        <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.07c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.38-.14-.2-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.26-.29.58-.36.77-.36.19 0 .38 0 .55.01.18.01.42-.07.65.49.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.2-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.69-.17 1.37z"/>
+      </svg>
+    `;
+
+    function esc(str) {
+      return String(str ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function waLink(message) {
+      return `https://wa.me/${CONFIG.phone}?text=${encodeURIComponent(message)}`;
+    }
+
+    function renderLogoSlot(slot) {
+      slot.innerHTML = `<img src="${esc(CONFIG.logoUrl)}" alt="${esc(CONFIG.name)}">`;
+      const img = slot.querySelector("img");
+      img.addEventListener("error", () => {
+        slot.innerHTML = `<span class="logo-fallback" aria-hidden="true">🐝</span>`;
+      }, { once: true });
+    }
+
+    function createMediaNode(src, caption) {
+      const box = document.createElement("div");
+      box.className = "media-box";
+
+      const img = document.createElement("img");
+      img.src = src;
+      img.alt = caption;
+      img.loading = "lazy";
+
+      img.addEventListener("error", () => {
+        box.innerHTML = `
+          <div class="media-placeholder">
+            <span class="ph-icon" aria-hidden="true">🐝</span>
+            <span class="ph-text">${esc(caption)}</span>
+            <span class="ph-sub">${esc(CONFIG.name)}</span>
+          </div>
+        `;
+      }, { once: true });
+
+      box.appendChild(img);
+      return box;
+    }
+
+    function init() {
+      const generalWa = waLink(`Здравствуйте! Хочу рассчитать стоимость уборки в ${CONFIG.name}`);
+      const telHref = `tel:+${CONFIG.phone}`;
+
+      // Inject inline SVG WhatsApp icons
+      document.querySelectorAll("[data-wa-icon]").forEach(el => {
+        el.innerHTML = WA_ICON_SVG;
+      });
+
+      // Logos
+      document.querySelectorAll("[data-logo-slot]").forEach(renderLogoSlot);
+
+      // Header & Hero text
+      document.getElementById("headerBrandName").textContent = CONFIG.name;
+      document.getElementById("headerPhone").textContent = CONFIG.phoneDisplay;
+      document.getElementById("headerPhone").href = telHref;
+      document.getElementById("headerWaBtn").href = generalWa;
+
+      document.getElementById("heroBadge").textContent = `Клининг · ${CONFIG.city}`;
+      document.getElementById("heroTagline").textContent = CONFIG.tagline;
+      document.getElementById("heroWaBtn").href = generalWa;
+      document.getElementById("heroPhoneBtn").href = telHref;
+      document.getElementById("heroMapBtn").href = CONFIG.mapUrl;
+
+      // Hero media & facts
+      const heroPhoto = CONFIG.photos[0] || { src: "assets/1.jpg", caption: CONFIG.name };
+      document.getElementById("heroMedia").appendChild(createMediaNode(heroPhoto.src, heroPhoto.caption));
+      document.getElementById("heroFacts").innerHTML = `
+        <div class="fact-item"><strong>Адрес</strong><span>${esc(CONFIG.address)}</span></div>
+        <div class="fact-item"><strong>Режим работы</strong><span>${esc(CONFIG.hours)}</span></div>
+        <div class="fact-item"><strong>Стоимость</strong><span>Индивидуальный расчёт</span></div>
+        <div class="fact-item"><strong>Выезд</strong><span>По городу и району</span></div>
+      `;
+
+      // Services
+      document.getElementById("servicesGrid").innerHTML = CONFIG.services.map(s => {
+        const msg = `Здравствуйте! Хочу узнать стоимость: «${s.name}» в ${CONFIG.name}`;
+        return `
+          <article class="card service-card">
+            <div class="service-head">
+              <h3>${esc(s.name)}</h3>
+              <span class="price-badge">${esc(s.priceLabel)}</span>
+            </div>
+            <p class="service-desc">${esc(s.description)}</p>
+            <a class="btn btn-wa btn-sm" href="${esc(waLink(msg))}" target="_blank" rel="noopener" data-track="wa_click">
+              ${WA_ICON_SVG}
+              <span>Узнать цену</span>
+            </a>
+          </article>
+        `;
+      }).join("");
+
+      // Photos
+      const photosGrid = document.getElementById("photosGrid");
+      CONFIG.photos.forEach(p => {
+        const fig = document.createElement("figure");
+        fig.className = "photo-card";
+        fig.appendChild(createMediaNode(p.src, p.caption));
+        const cap = document.createElement("figcaption");
+        cap.textContent = p.caption;
+        fig.appendChild(cap);
+        photosGrid.appendChild(fig);
+      });
+
+      // Features
+      document.getElementById("featuresGrid").innerHTML = CONFIG.features.map(f => `
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">${esc(f.icon)}</div>
+          <div>
+            <h3>${esc(f.title)}</h3>
+            <p>${esc(f.text)}</p>
+          </div>
+        </article>
+      `).join("");
+
+      // Reviews
+      document.getElementById("reviewsGrid").innerHTML = CONFIG.reviews.map(r => `
+        <article class="card review-card">
+          <div class="review-meta">
+            <span class="review-author">${esc(r.author)}</span>
+            <span class="review-source">${esc(r.source)}</span>
+          </div>
+          <p class="review-text">«${esc(r.text)}»</p>
+        </article>
+      `).join("");
+
+      // Contacts
+      document.getElementById("contactsList").innerHTML = `
+        <div class="contact-item">
+          <span class="contact-icon" aria-hidden="true">📍</span>
+          <div>
+            <span class="contact-label">Адрес</span>
+            <span class="contact-value">${esc(CONFIG.address)}</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon" aria-hidden="true">🕘</span>
+          <div>
+            <span class="contact-label">Режим работы</span>
+            <span class="contact-value">${esc(CONFIG.hours)}</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon" aria-hidden="true">📞</span>
+          <div>
+            <span class="contact-label">Телефон / WhatsApp</span>
+            <span class="contact-value"><a href="${esc(telHref)}" data-track="phone_click">${esc(CONFIG.phoneDisplay)}</a></span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon" aria-hidden="true">📸</span>
+          <div>
+            <span class="contact-label">Instagram</span>
+            <span class="contact-value"><a href="${esc(CONFIG.instagramUrl)}" target="_blank" rel="noopener">@pchelka_kbr_07</a></span>
+          </div>
+        </div>
+      `;
+      document.getElementById("contactsMapBtn").href = CONFIG.mapUrl;
+      document.getElementById("contactsIgBtn").href = CONFIG.instagramUrl;
+
+      // Final CTA
+      document.getElementById("finalTitle").textContent = CONFIG.final.title;
+      document.getElementById("finalText").textContent = CONFIG.final.text;
+      document.getElementById("finalWaBtn").href = generalWa;
+      document.getElementById("finalPhoneBtn").href = telHref;
+      document.getElementById("finalPhoneBtn").textContent = CONFIG.phoneDisplay;
+
+      // Sticky bar
+      document.getElementById("stickyWaBtn").href = generalWa;
+      document.getElementById("stickyPhoneBtn").href = telHref;
+
+      // Footer
+      document.getElementById("footerYear").textContent = new Date().getFullYear();
+      document.getElementById("footerName").textContent = CONFIG.name;
+
+      // Yandex.Metrika (optional)
+      if (CONFIG.metrikaId) {
+        (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+        (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+        ym(CONFIG.metrikaId, "init", { clickmap:true, trackLinks:true, accurateTrackBounce:true });
+
+        document.addEventListener("click", (e) => {
+          const el = e.target.closest("[data-track]");
+          if (!el || typeof ym !== "function") return;
+          ym(CONFIG.metrikaId, "reachGoal", el.getAttribute("data-track"));
+        });
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>
