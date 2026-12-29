@@ -536,12 +536,64 @@
 
     /* Footer */
     footer {
-      padding: 20px 0 12px;
+      padding: 20px 0 16px;
       text-align: center;
       font-size: 13px;
       color: var(--muted);
       border-top: 1px solid var(--border);
       margin-top: 12px;
+    }
+
+    /* Developer Referral / Credit Block */
+    .dev-credit {
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+    }
+
+    .dev-credit-text {
+      color: var(--muted);
+    }
+
+    .dev-credit-name {
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .dev-credit-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .dev-link-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 11px;
+      border-radius: 999px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 12px;
+      font-weight: 600;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .dev-link-btn:hover {
+      background: var(--card-2);
+      border-color: #FCD34D;
+    }
+
+    .dev-link-btn svg {
+      width: 14px;
+      height: 14px;
     }
 
     /* Mobile Sticky Bottom Bar */
@@ -904,7 +956,11 @@
 
   <footer>
     <div class="container">
-      © <span id="footerYear"></span> <span id="footerName">Pchelka KBR</span> · Тырныауз. Все права защищены.
+      <div>
+        © <span id="footerYear"></span> <span id="footerName">Pchelka KBR</span> · Тырныауз. Все права защищены.
+      </div>
+      <!-- Блок разработчика (рефералка) -->
+      <div class="dev-credit" id="devCredit"></div>
     </div>
   </footer>
 
@@ -932,13 +988,11 @@
       instagramUrl: "https://www.instagram.com/pchelka_kbr_07/",
       logoUrl: "assets/logo.jpg",
 
-      // Фото для главного экрана ПК (вход в офис)
       heroPhoto: {
         src: "assets/Вход.jpg",
         caption: "Вход в офис — Эльбрусский проспект, 53"
       },
 
-      // Галерея работ (без фото торта!)
       photos: [
         { src: "assets/11.jpg", caption: "Химчистка мягкой мебели и уборка помещений" },
         { src: "assets/1.png", caption: "Чистка дивана" },
@@ -1037,12 +1091,35 @@
         text: "Напишите в WhatsApp — рассчитаем стоимость по площади или фото."
       },
 
+      // ============================================================
+      // БЛОК РАЗРАБОТЧИКА (РЕФЕРАЛКА)
+      // ОБЯЗАТЕЛЬНО ЗАМЕНИ phone И phoneDisplay НА СВОИ ДАННЫЕ!
+      // ============================================================
+      developer: {
+        enabled: true,
+        name: "Алим",
+        role: "Веб-разработчик",
+        phone: "79287172847",          // <-- ВСТАВЬ СВОЙ НОМЕР В ФОРМАТЕ 7XXXXXXXXXX
+        phoneDisplay: "+7 (928) 717-28-47", // <-- И КРАСИВЫЙ ФОРМАТ
+        tgUsername: "Alimdev07",                // можно указать Telegram без @ (например, "alim_dev"), если есть
+        portfolioUrl: "",              // если есть портфолио/сайт, можно вставить ссылку
+        promoText: "Нужен такой же сайт для вашего бизнеса?",
+        waMessage: "Здравствуйте, Алим! Увидел сайт Pchelka KBR (перешёл с их страницы) — хочу заказать сайт для своего бизнеса.",
+        ref: "pchelka_kbr"
+      },
+
       metrikaId: null
     };
 
     const WA_ICON_SVG = `
       <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
         <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.07c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.38-.14-.2-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.26-.29.58-.36.77-.36.19 0 .38 0 .55.01.18.01.42-.07.65.49.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.2-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.69-.17 1.37z"/>
+      </svg>
+    `;
+
+    const TELEGRAM_ICON_SVG = `
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+        <path d="M21.94 4.3 18.7 19.6c-.24 1.07-.87 1.33-1.76.83l-4.87-3.59-2.35 2.26c-.26.26-.48.48-.98.48l.35-4.95 9-8.13c.39-.35-.09-.54-.61-.19L6.35 13.4l-4.78-1.5c-1.04-.32-1.06-1.04.22-1.54l18.67-7.2c.86-.32 1.62.2 1.48 1.14z"/>
       </svg>
     `;
 
@@ -1055,8 +1132,8 @@
         .replace(/'/g, "&#39;");
     }
 
-    function waLink(message) {
-      return `https://wa.me/${CONFIG.phone}?text=${encodeURIComponent(message)}`;
+    function waLink(message, phone) {
+      return `https://wa.me/${phone || CONFIG.phone}?text=${encodeURIComponent(message)}`;
     }
 
     function renderLogoSlot(slot) {
@@ -1090,6 +1167,47 @@
       return box;
     }
 
+    function renderDeveloperCredit() {
+      const dev = CONFIG.developer;
+      const container = document.getElementById("devCredit");
+      if (!container || !dev || !dev.enabled) return;
+
+      const cleanDevPhone = String(dev.phone || "").replace(/\D/g, "");
+      const refMessage = `${dev.waMessage} (ref: ${dev.ref})`;
+      const devWa = `https://wa.me/${cleanDevPhone}?text=${encodeURIComponent(refMessage)}`;
+      const devTel = `tel:+${cleanDevPhone}`;
+
+      const tgLink = dev.tgUsername ? `https://t.me/${encodeURIComponent(dev.tgUsername)}` : "";
+      const portfolioLink = dev.portfolioUrl
+        ? `${dev.portfolioUrl}${dev.portfolioUrl.includes("?") ? "&" : "?"}ref=${encodeURIComponent(dev.ref)}`
+        : "";
+
+      const extraActions = [
+        tgLink
+          ? `<a class="dev-link-btn" href="${esc(tgLink)}" target="_blank" rel="noopener" data-track="dev_tg_click">${TELEGRAM_ICON_SVG}<span>Telegram</span></a>`
+          : "",
+        portfolioLink
+          ? `<a class="dev-link-btn" href="${esc(portfolioLink)}" target="_blank" rel="noopener" data-track="dev_portfolio_click">Портфолио</a>`
+          : ""
+      ].filter(Boolean).join("");
+
+      container.innerHTML = `
+        <div class="dev-credit-text">
+          ${esc(dev.promoText)} · Сайт разработал: <span class="dev-credit-name">${esc(dev.name)}</span> (${esc(dev.role)})
+        </div>
+        <div class="dev-credit-actions">
+          <a class="dev-link-btn" href="${esc(devWa)}" target="_blank" rel="noopener" data-track="dev_wa_click">
+            ${WA_ICON_SVG}
+            <span>Хочу такой же сайт</span>
+          </a>
+          <a class="dev-link-btn" href="${esc(devTel)}" data-track="dev_phone_click">
+            📞 ${esc(dev.phoneDisplay)}
+          </a>
+          ${extraActions}
+        </div>
+      `;
+    }
+
     function init() {
       const generalWa = waLink(`Здравствуйте! Хочу рассчитать стоимость уборки в ${CONFIG.name}`);
       const telHref = `tel:+${CONFIG.phone}`;
@@ -1111,7 +1229,6 @@
       document.getElementById("heroPhoneBtn").href = telHref;
       document.getElementById("heroMapBtn").href = CONFIG.mapUrl;
 
-      // Hero media (фото входа, а не торт)
       const heroPhoto = CONFIG.heroPhoto || CONFIG.photos[0];
       document.getElementById("heroMedia").appendChild(createMediaNode(heroPhoto.src, heroPhoto.caption));
 
@@ -1214,6 +1331,8 @@
 
       document.getElementById("footerYear").textContent = new Date().getFullYear();
       document.getElementById("footerName").textContent = CONFIG.name;
+
+      renderDeveloperCredit();
 
       if (CONFIG.metrikaId) {
         (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
